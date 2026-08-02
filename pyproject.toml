@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-actions-log-parser"
+version = "0.1.0"
+description = "Extract structured failure information from GitHub Actions logs"
+requires-python = ">=3.10"
+
+[tool.pylint.main]
+py-version = "3.10"
+
+[tool.pylint.format]
+max-line-length = 100
